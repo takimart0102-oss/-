@@ -1,0 +1,5 @@
+{
+  "name": "Snake Game",
+  "description": "A classic Snake game with a 40x40 grid, score tracking, and keyboard controls.",
+  "requestFramePermissions": []
+}
